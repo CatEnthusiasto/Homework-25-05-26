@@ -1,13 +1,14 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+public class Main {
+    void main() {
+        Author author1 = new Author("Lev", "Tolstoi");
+        Book book1 = new Book("War and Peace", author1, 1873);
+        System.out.println(author1);
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+        Author author2 = new Author("Nikolai", "Gogol");
+        Book book2 = new Book("Peacetown", author2, 1835);
+        System.out.println(book2);
+
+        book2.setPublishYear(1840);
+        System.out.println(book2);
     }
 }
